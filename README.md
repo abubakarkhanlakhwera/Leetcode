@@ -1,36 +1,27 @@
-# Leetcode
+# LeetCode Practice
 
-LeetCode practice workspace for algorithms and problem solving.
+Algorithm and problem-solving practice workspace.
 
-## Overview
+## Purpose
 
-This is a Programming practice repository. It is part of my broader GitHub portfolio showing hands-on work across AI, web development, automation, and software engineering fundamentals.
+This repository is for improving coding-interview fundamentals through repeated algorithm practice. It signals problem-solving discipline more than product development.
 
-## What It Demonstrates
+## What This Shows
 
-- Practical implementation and experimentation rather than only theory.
-- Familiarity with the repository's core stack and development workflow.
-- Iterative learning through small projects, exercises, or prototypes.
+- Algorithm practice
+- Problem-solving repetition
+- Interview preparation
 
-## Tech Stack
+## Stack
 
-- Primary language: Not detected by GitHub yet
-- Topics: algorithms, leetcode, problem-solving
-
-## Repository Structure
-
-- Top-level folders: No top-level folders detected.
-- Top-level files: No top-level files detected.
-
-## Status
-
-This is a learning/prototype repository kept public to show practice, experimentation, and growth.
+- Algorithms
+- Data structures
 
 ## Next Improvements
 
-- Add screenshots, sample outputs, or a short demo where relevant.
-- Expand setup instructions for local development.
-- Document the main learning outcome, architecture, and edge cases.
+- Add solved-problem index
+- Group by topic and difficulty
+- Add explanations for selected solutions
 
 ## Author
 
